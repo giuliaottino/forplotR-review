@@ -1,0 +1,15 @@
+citHeader("To cite the forplotR package in publications, use:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "{forplotR}: Streamlined Forest Plot Data Management and Visualization",
+  author = person(given = "Anonymous", family = "Author(s)"),
+  year = "2025",
+  note = paste("R package version", meta$Version,
+               "(anonymized copy for double-anonymous peer review)"),
+  textVersion = paste0(
+    "Anonymous (2025). forplotR: Streamlined Forest Plot ",
+    "Data Management and Visualization. R package version ", meta$Version,
+    " (anonymized copy for double-anonymous peer review)."
+  )
+)

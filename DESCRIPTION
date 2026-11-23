@@ -1,0 +1,63 @@
+Package: forplotR
+Type: Package
+Title: Streamlined Forest Plot Data Management and Visualization
+Version: 1.0.0
+Authors@R:
+    person(given = "Anonymous", family = "Author(s)",
+           email = "anonymous@example.org",
+           role = c("aut", "cre"))
+Description: Tools for managing and visualizing permanent forest plot data
+    collected in the 'ForestPlots.net' field-sheet and Query Library formats
+    and in the layout of the Brazilian 'MONITORA' biodiversity monitoring
+    program. Functions build interactive 'HTML' plot maps of tagged trees
+    with voucher photographs and filters for taxonomy and collection status
+    ('forplot_map()'); produce plot- and subplot-level collection-balance
+    reports, species checklists and 'Excel' summaries of collection
+    completeness ('forplot_balance()'); organize voucher image folders by
+    updated identification ('forplot_vouchers()'); fill herbarium label
+    spreadsheets such as 'JABOT' and 'BRAHMS' from field data
+    ('forplot_sheets()'); and cross-check field determinations against
+    specimen records of a 'JABOT' herbarium Darwin Core Archive
+    ('forplot_crossdet()').
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.1.0)
+Imports:
+    data.table,
+    dplyr,
+    geosphere,
+    ggplot2,
+    grDevices,
+    grid,
+    htmltools,
+    htmlwidgets,
+    jsonlite,
+    leaflet,
+    magrittr,
+    openxlsx,
+    readr,
+    readxl,
+    rmarkdown,
+    stats,
+    stringi,
+    stringr,
+    tibble,
+    tidyr,
+    tools,
+    utils,
+    writexl
+Suggests:
+    DBI,
+    duckdb,
+    geodata,
+    jabotR,
+    knitr,
+    terra,
+    testthat (>= 3.2.0),
+    withr
+VignetteBuilder: knitr
+Roxygen: list(markdown = TRUE)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
