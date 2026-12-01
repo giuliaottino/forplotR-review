@@ -189,7 +189,7 @@
 #' to keep the map.
 #'
 #' @param logos Logos shown in the header of the map. A character vector that
-#' may mix logo names (\code{"forplotR"}, \code{"jbrj"}, \code{"ci"},
+#' may mix logo names (\code{"forplotR"}, \code{"institution"}, \code{"ci"},
 #' \code{"iakio"}, \code{"monitora"}, \code{"forestplots"}), presets
 #' (\code{"default"}, \code{"panara"}, \code{"monitora"},
 #' \code{"forestplots"}) and paths to your own image files, as in

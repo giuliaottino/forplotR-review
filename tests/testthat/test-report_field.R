@@ -1,4 +1,4 @@
-# Field report of forplot_balance() (R/report_field.R)
+# Field report of forplot_balance() (R/aux_fxns_report.R)
 
 .rus01_coords <- function() {
   fp <- withr::local_tempfile(fileext = ".xlsx", .local_envir = parent.frame())
@@ -262,7 +262,7 @@ test_that("report logos resolve presets, names and files", {
   # order is kept, repeats are dropped, custom files are accepted
   svg <- withr::local_tempfile(fileext = ".svg")
   writeLines('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2 1"><rect width="2" height="1"/></svg>', svg)
-  mix <- .resolve_report_logos(c("JBRJ", svg, "default"))
+  mix <- .resolve_report_logos(c("INSTITUTION", svg, "default"))
   expect_identical(nrow(mix), 3L)
   expect_match(mix$alt[1], "Institutional logo", fixed = TRUE)
   expect_true(startsWith(mix$src[2], "data:image/svg+xml;base64,"))
@@ -307,7 +307,7 @@ test_that("MONITORA and ForestPlots logos work as a preset or as a single logo",
   # in a list they are just that logo, in the order given
   one <- .resolve_report_logos(c("forestplots", "forplotR"))
   expect_identical(one$alt, c("ForestPlots.net", "forplotR"))
-  all6 <- .resolve_report_logos(c("forplotR", "jbrj", "ci", "iakio", "monitora", "forestplots"))
+  all6 <- .resolve_report_logos(c("forplotR", "institution", "ci", "iakio", "monitora", "forestplots"))
   expect_identical(nrow(all6), 6L)
   expect_true(all(startsWith(all6$src, "data:image/png;base64,")))
   # forplotR and the institutional placeholder carry no link in this copy

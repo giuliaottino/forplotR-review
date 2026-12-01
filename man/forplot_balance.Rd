@@ -122,7 +122,7 @@ language (\code{"parcela"} in Portuguese, Panará and Spanish,
 \item{logos}{Logos shown at the top of the HTML and PDF report. A character
 vector that may mix logo names, presets and paths to your own image files
 (PNG, SVG or JPEG), in the order they should appear. Logos shipped with the
-package: \code{"forplotR"}, \code{"jbrj"} (institutional logo, replaced by a
+package: \code{"forplotR"}, \code{"institution"} (institutional logo, replaced by a
 placeholder in this anonymized copy), \code{"ci"} (Conservação Internacional), \code{"iakio"}
 (Associação Iakiô Panará), \code{"monitora"} (Programa MONITORA, ICMBio)
 and \code{"forestplots"} (ForestPlots.net). Presets: \code{"default"} is

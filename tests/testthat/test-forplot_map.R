@@ -1570,7 +1570,7 @@ test_that("forplot_map puts the chosen logos in the map header", {
   expect_true(grepl("alt='forplotR'", h, fixed = TRUE))
 
   # the first logo beside the title, the others in a row
-  h <- run(logos = c("forplotR", "jbrj", "monitora", "forestplots"))
+  h <- run(logos = c("forplotR", "institution", "monitora", "forestplots"))
   expect_identical(count(h, "class='fp-logo'"), 1L)
   expect_identical(count(h, "class='fp-partner'"), 3L)
   expect_true(grepl("alt='ForestPlots.net'", h, fixed = TRUE))
