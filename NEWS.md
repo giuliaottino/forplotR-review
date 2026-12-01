@@ -1,5 +1,19 @@
 # forplotR (development version)
 
+- `forplot_crossdet()` fixes:
+  - With `input_type = "field_sheet"` the inventory determination is read
+    from `Original determination`. Before, the sheet went through the FP
+    query reader, which merged the plot metadata row into the header and
+    took `Morphospecies` as the determination, so most vouchers were
+    reported with the wrong diagnostic class. Field sheets are now read like
+    in the other `forplot_*()` functions.
+  - JABOT `occurrence.txt` files are read without quote characters first,
+    as their archives declare, and the reading stops at the first attempt
+    that works, so a file is never loaded twice. Five of the six previous
+    attempts always failed on JABOT archives and their errors were hidden.
+  - When no records are loaded, the error names the herbarium codes and
+    shows the last read error.
+
 - `forplot_map()` zoom and subplot fixes:
   - The map opens framing the plot no closer than zoom 17, and the "back to
     plot" button uses the same limit. Before, it opened at zoom 19-20, where
